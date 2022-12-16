@@ -1,4 +1,4 @@
-# K2HASH golang [![To Japanese](./images/en.png)](Home_jpn)
+# K2HASH golang [![To Japanese](https://github.com/yahoojapan/k2hash_go/wiki/images/en.png)](Home_jpn)
 
 **K2HASH golang** (K2HASH golang - NoSQL Key Value Store(KVS) Go library) is **K2HASH** Go language client library.
 You can use this library to implement **K2HASH** slave-side client applications in **Go language**.
